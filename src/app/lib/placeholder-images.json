@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Modern home renovation under process",
+      "imageUrl": "https://picsum.photos/seed/construction1/1920/1080",
+      "imageHint": "construction renovation"
+    },
+    {
+      "id": "service-kitchen",
+      "description": "Luxury kitchen renovation",
+      "imageUrl": "https://picsum.photos/seed/kitchen/600/400",
+      "imageHint": "kitchen renovation"
+    },
+    {
+      "id": "service-bathroom",
+      "description": "Modern bathroom redesign",
+      "imageUrl": "https://picsum.photos/seed/bathroom/600/400",
+      "imageHint": "bathroom renovation"
+    },
+    {
+      "id": "project-apartment",
+      "description": "Full apartment reform",
+      "imageUrl": "https://picsum.photos/seed/apartment/800/600",
+      "imageHint": "apartment construction"
+    }
+  ]
+}
